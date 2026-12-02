@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Скачать Telos Diary для Android и узнать, как установить приложение, подключить Госуслуги и получать обновления.">
+  <link rel="preload" href="/static/fonts/Onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/static/android.css?v=5">
+  <script defer src="/static/android-viewer.js?v=3"></script>
+  <title>Telos Diary для Android</title>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top wrap">
+    <a class="wordmark" href="/android" aria-label="Telos Diary, начало страницы"><img class="logo-type" src="/static/brand/telos-wordmark.svg" alt="" width="130" height="12"><span>diary</span></a>
+    <nav aria-label="Разделы"><a href="#guide">Установка</a><a href="#codes">Коды входа</a><a href="#privacy">Данные</a></nav>
+    <a class="web" href="/">Веб-дневник <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">Тот самый <br>электронный <br>дневник</h1>
+        <p class="lede">Моя попытка сделать удобный электронный дневник. Уроки, задания и оценки в одном приложении. Если нужны только расписание и задания, можно начать без Госуслуг.</p>
+        <div class="cta"><div class="actions">{{DOWNLOAD}}{{SOURCE_LINK}}</div><p>{{FACTS}}</p></div>
+      </div>
+      <section class="viewer" data-viewer aria-label="Экраны Telos Diary с демонстрационными данными">
+        <div class="viewer-controls" hidden>
+          <div class="viewer-tabs" role="group" aria-label="Выбрать экран">
+            <button type="button" data-slide="0" aria-pressed="true" aria-controls="shot-diary">Дневник</button>
+            <button type="button" data-slide="1" aria-pressed="false" aria-controls="shot-grades">Оценки</button>
+            <button type="button" data-slide="2" aria-pressed="false" aria-controls="shot-settings">Настройки</button>
+          </div>
+          <button type="button" class="play-toggle" aria-label="Приостановить смену экранов" title="Приостановить смену экранов" hidden>
+            <svg class="pause-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 5v14m6-14v14" stroke-linecap="round"/></svg>
+            <svg class="play-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 5 10 7-10 7Z" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="viewer-stage" aria-live="off">
+          <figure class="screen" id="shot-diary" data-screen aria-label="Дневник">
+            <a class="phone" href="/static/android-media/diary.webp" aria-label="Открыть скриншот дневника в полном размере"><img src="/static/android-media/diary.webp" alt="Дневник: даты, уроки и домашние задания" width="720" height="1431" fetchpriority="high"></a>
+            <figcaption class="annotations">
+              <div class="note note-date right"><b>Выбранный день</b><span>Листайте дни свайпом.</span></div>
+              <div class="note note-status left"><b>Значок предмета</b><span>Цвет показывает статус задания.</span></div>
+              <div class="note note-dock right"><b>Вкладки</b><span>Дневник, оценки и настройки.</span></div>
+            </figcaption>
+          </figure>
+          <figure class="screen" id="shot-grades" data-screen aria-label="Оценки" hidden>
+            <a class="phone" href="/static/android-media/grades.webp" aria-label="Открыть скриншот оценок в полном размере"><img src="/static/android-media/grades.webp" alt="Оценки с весами и средним баллом по предмету" width="720" height="1431"></a>
+            <figcaption class="annotations">
+              <div class="note note-term left"><b>Период</b><span>Выберите год или полугодие.</span></div>
+              <div class="note note-average right"><b>Официальный прогноз</b><span>Из «Моей школы», если доступен.</span></div>
+              <div class="note note-weight left"><b>Вес оценки</b><span>Коснитесь оценки для деталей.</span></div>
+            </figcaption>
+          </figure>
+          <figure class="screen" id="shot-settings" data-screen aria-label="Настройки" hidden>
+            <a class="phone" href="/static/android-media/settings.webp" aria-label="Открыть скриншот настроек в полном размере"><img src="/static/android-media/settings.webp" alt="Настройки Telos Diary: профиль, язык, тема и подключение электронного дневника" width="720" height="1431"></a>
+            <figcaption class="annotations">
+              <div class="note note-theme left"><b>Тема</b><span>Светлая, тёмная или системная.</span></div>
+              <div class="note note-connection right"><b>Дневник Госуслуг</b><span>Подключение для личных оценок.</span></div>
+              <div class="note note-code left"><b>Коды для входа</b><span>Необязательная подсказка кода.</span></div>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="viewer-caption">Снято на Pixel. Задания и оценки — для примера.</p>
+        <noscript><p class="viewer-caption"><a href="/static/android-media/grades.webp">Оценки</a> · <a href="/static/android-media/settings.webp">Настройки</a></p></noscript>
+      </section>
+    </section>
+    <div class="handbook">
+      <div class="wrap handbook-grid">
+        <aside class="contents"><p>Справочник</p><nav aria-label="Содержание справочника"><a href="#guide">Установка</a><a href="#signin">Вход через Госуслуги</a><a href="#codes">Коды подтверждения</a><a href="#updates">Обновления</a><a href="#privacy">Как хранятся данные</a></nav></aside>
+        <div class="chapters">
+          <section id="guide"><h2>Как установить</h2><ol class="steps"><li><b>Скачайте APK на телефон.</b> Используйте ссылку на этой странице.</li><li><b>Откройте скачанный файл.</b> Android покажет системное окно установки. Продолжайте только если доверяете источнику файла.</li><li><b>Откройте Telos Diary.</b> Выберите школу и класс для гостевого режима или подключите Госуслуги.</li></ol><p class="hint">Если на телефоне уже есть Telos Diary, установите новую версию поверх неё — не удаляйте приложение перед обновлением.</p></section>
+          <section id="signin"><h2>Вход через Госуслуги</h2><p>Откройте <b>Настройки → Подключённый дневник</b>. Telos организует вход в Госуслуги через сервер, чтобы получать расписание, задания и оценки. Перед входом приложение показывает, какие данные будут обработаны.</p><p>Если Госуслуги попросят подтверждение, введите код и нажмите <b>Подтвердить код</b>. После входа выберите ученика, если предложено несколько. Гостевой режим работает без Госуслуг.</p></section>
+          <section id="codes"><h2>Коды подтверждения</h2><p>Доступ к уведомлениям необязателен. Он нужен, только если вы хотите, чтобы Telos предложил код из SMS или MAX во время входа. Даже тогда вход нужно подтвердить вручную.</p>
+            <ol class="code-steps">
+              <li><div><b>Найдите «Коды для входа».</b> Откройте вкладку «Настройки» в Telos Diary и нажмите на строку в разделе «Электронный дневник».</div><a href="/static/android-media/code-overview.webp"><img src="/static/android-media/code-overview.webp" alt="Строка «Коды для входа» под Госуслугами в настройках Telos Diary" width="720" height="382" loading="lazy"></a></li>
+              <li><div><b>Откройте системные настройки.</b> Нажмите «Открыть доступ к уведомлениям».</div><a href="/static/android-media/code-settings.webp"><img src="/static/android-media/code-settings.webp" alt="Кнопка «Открыть доступ к уведомлениям» в раскрытом разделе" width="720" height="384" loading="lazy"></a></li>
+              <li><div><b>Проверьте переключатель.</b> Если Android разрешает доступ, включите «Доступ к уведомлениям» для Telos Diary (<span lang="en">Allow notification access</span>).</div><a href="/static/android-media/android-access.webp"><img src="/static/android-media/android-access.webp" alt="Переключатель Allow notification access в системных настройках Pixel" width="720" height="145" loading="lazy"></a></li>
+            </ol>
+            <details class="restricted-guide" open><summary>Если Android блокирует доступ</summary>
+              <p>На Android 13 и новее доступ к уведомлениям для приложений, установленных из APK, может быть ограничен. Продолжайте только в том случае, если доверяете приложению и источнику APK.</p>
+              <ol class="code-steps">
+                <li><div><b>Откройте «О приложении».</b> В системных настройках выберите «Приложения» → «Все приложения» → Telos Diary.</div><a href="/static/android-media/android-app-info.webp"><img src="/static/android-media/android-app-info.webp" alt="Системная страница App info для Telos Diary на Pixel" width="720" height="415" loading="lazy"></a></li>
+                <li><div><b>Откройте меню ⋮.</b> Ищите его на экране «О приложении» или, как на этом Pixel, внутри «Разрешения». Если рядом с «Все разрешения» есть пункт «Разрешить ограниченные настройки» (<span lang="en">Allow restricted settings</span>), выберите его и выполните указания Android.</div><figure class="guide-shot"><a href="/static/android-media/android-permissions-menu.webp"><img src="/static/android-media/android-permissions-menu.webp" alt="Открытое меню на экране разрешений Telos Diary на Pixel" width="720" height="413" loading="lazy"></a><figcaption>На этом Pixel ограниченные настройки уже разрешены, поэтому виден только пункт «Все разрешения». Сам по себе он ничего не включает.</figcaption></figure></li>
+                <li><div><b>Вернитесь в Telos Diary.</b> Снова откройте «Коды для входа» → «Открыть доступ к уведомлениям» и проверьте переключатель.</div></li>
+              </ol>
+              <p><a href="https://support.google.com/android/answer/12623953?hl=ru">Справка Google об ограниченных настройках</a></p>
+              <p class="hint">Если пункта нет или доступ всё равно недоступен, вставьте код вручную либо воспользуйтесь системным автозаполнением.</p>
+            </details></section>
+          <section id="updates"><h2>Обновления</h2><p>Telos проверяет наличие новой версии при открытии дневника. Если выпуск доступен, откройте <b>Настройки → Обновления</b>. Приложение проверяет файл перед передачей установщику. Установку всегда подтверждаете вы.</p><p>Если встроенная установка недоступна на вашем телефоне, скачайте подписанный APK с этой страницы и откройте его вручную.</p></section>
+          <section id="privacy"><h2>Как хранятся данные</h2><p>Участники класса видят общие записи расписания и задания, которыми вы поделились. Оценки из подключённого дневника не видны одноклассникам. Сервер хранит данные подключения в зашифрованном виде. Отключить Госуслуги можно в настройках Telos.</p><p>Для проверки домашних заданий часть текста задания или ответа на замечание может передаваться сервису Inception Labs. Пароли, коды входа и оценки в эту проверку не передаются.</p><details><summary>Подпись и контрольная сумма APK</summary><p>Android проверяет подпись приложения при установке. SHA-256 опубликованного файла:</p><code class="checksum">{{SHA256}}</code></details></section>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap foot"><span class="credit">by m13rix</span><a href="/">Открыть веб-дневник</a><a href="#main">Наверх ↑</a></footer>
+</body>
+</html>

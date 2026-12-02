@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The supplied TELOS.svg, preserving its view box, paths and stroke geometry. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="178dp" android:height="15.61dp"
+    android:viewportWidth="593" android:viewportHeight="52">
+    <group android:translateX="-51" android:translateY="-44">
+        <path android:fillColor="#FFFFFF" android:pathData="M53.8,45.5h62.9q1,0 1,1v2.6q0,1 -1,1h-62.9q-1,0 -1,-1v-2.6q0,-1 1,-1z M83.7,48h3q0.9,0 0.9,0.9v44.4q0,0.9 -0.9,0.9h-3q-0.9,0 -0.9,-0.9v-44.4q0,-0.9 0.9,-0.9z M185.7,45.5h61.5q1,0 1,1v2.6q0,1 -1,1h-61.5q-1,0 -1,-1v-2.6q0,-1 1,-1z M185.7,67.7h61.5q1,0 1,1v2.6q0,1 -1,1h-61.5q-1,0 -1,-1v-2.6q0,-1 1,-1z M185.7,89.8h61.5q1,0 1,1v2.6q0,1 -1,1h-61.5q-1,0 -1,-1v-2.6q0,-1 1,-1z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="4.6"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M321.7,47.8V81.2Q321.7,92 332.5,92H377.5 M456.4,47.8H496.3A10.2,9.8 0,0 1,506.5 57.6V82.2A10.2,9.8 0,0 1,496.3 92H456.4A10.2,9.8 0,0 1,446.2 82.2V57.6A10.2,9.8 0,0 1,456.4 47.8Z M636.1,47.8H594.6C586.8,47.8 582.9,51.2 582.9,58.9C582.9,66.6 587.2,69.9 594.6,69.9H627.8C635.5,69.9 639.3,73.6 639.3,81C639.3,88.4 635.5,92 627.8,92H583.7" />
+    </group>
+</vector>

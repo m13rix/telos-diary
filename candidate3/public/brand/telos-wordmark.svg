@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="51 44 593 52" role="img" aria-labelledby="title">
+  <title id="title">TELOS</title>
+  <g fill="#172a27">
+    <rect x="52.8" y="45.5" width="64.9" height="4.6" rx="1"/>
+    <rect x="82.8" y="48" width="4.8" height="46.2" rx="0.9"/>
+    <rect x="184.7" y="45.5" width="63.5" height="4.6" rx="1"/>
+    <rect x="184.7" y="67.7" width="63.5" height="4.6" rx="1"/>
+    <rect x="184.7" y="89.8" width="63.5" height="4.6" rx="1"/>
+  </g>
+  <g fill="none" stroke="#172a27" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M321.7 47.8 V81.2 Q321.7 92 332.5 92 H377.5"/>
+    <rect x="446.2" y="47.8" width="60.3" height="44.2" rx="10.2" ry="9.8"/>
+    <path d="M636.1 47.8 H594.6 C586.8 47.8 582.9 51.2 582.9 58.9 C582.9 66.6 587.2 69.9 594.6 69.9 H627.8 C635.5 69.9 639.3 73.6 639.3 81 C639.3 88.4 635.5 92 627.8 92 H583.7"/>
+  </g>
+</svg>

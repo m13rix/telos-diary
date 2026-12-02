@@ -1,0 +1,67 @@
+plugins { id 'com.android.application' }
+
+def env = System.getenv()
+def releaseBaseUrl = env.TD_BASE_URL ?: providers.gradleProperty('tdBaseUrl').orElse('https://diary.telos-spark.com').get()
+def releaseVersionName = env.TD_VERSION_NAME ?: '1.0.0'
+def releaseVersionCode = (env.TD_VERSION_CODE ?: '1').toInteger()
+def keystorePath = env.TD_KEYSTORE
+
+android {
+    namespace 'com.telos.localoplog.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.telos.localoplog"
+        minSdk 24
+        targetSdk 34
+        versionCode releaseVersionCode
+        versionName releaseVersionName
+    }
+
+    buildFeatures { buildConfig true }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs = ['src/main/java', '../../core/src']
+        }
+    }
+
+    signingConfigs {
+        if (keystorePath) {
+            release {
+                storeFile file(keystorePath)
+                storePassword env.TD_KEYSTORE_PASSWORD
+                keyAlias env.TD_KEY_ALIAS ?: 'telos-diary'
+                keyPassword env.TD_KEY_PASSWORD
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            if (providers.gradleProperty('tdOfficialSignInPreview').isPresent()) {
+                applicationIdSuffix '.officialpreview'
+                versionNameSuffix '-official-preview'
+            }
+            buildConfigField "String", "DEFAULT_BASE_URL", '"http://10.0.2.2:7804"'
+        }
+        release {
+            buildConfigField "String", "DEFAULT_BASE_URL", "\"${releaseBaseUrl}\""
+            minifyEnabled false
+            if (keystorePath) signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    // FileProvider only: the downloaded attachment is exposed as a one-shot, read-only content URI.
+    // Transitive metadata packages are not needed at runtime for FileProvider; the project builds
+    // offline with only the official core AAR cached locally.
+    implementation('androidx.core:core:1.13.1') { transitive = false }
+    testImplementation 'junit:junit:4.13.2'
+}

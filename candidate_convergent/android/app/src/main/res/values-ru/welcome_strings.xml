@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_title">Тот самый</string>
+    <string name="welcome_title_finish">электронный дневник</string>
+    <string name="welcome_description">Расписание и задания доступны без аккаунта. Войдите через Госуслуги, чтобы видеть и оценки.</string>
+    <string name="welcome_guest">Открыть без аккаунта</string>
+    <string name="welcome_gosuslugi">Войти через Госуслуги</string>
+    <string name="welcome_signed_out">Вы вышли. Неотправленные изменения сохранены на телефоне.</string>
+    <string name="welcome_debug_server">Сервер разработки</string>
+    <string name="welcome_debug_apply">Применить</string>
+    <string name="welcome_debug_applied">Сервер: %1$s</string>
+    <string name="otp_listener_label">Коды Telos Diary</string>
+</resources>

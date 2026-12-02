@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_title">Your diary.</string>
+    <string name="welcome_title_finish">Refined.</string>
+    <string name="welcome_description">Schedule and homework, no account needed. Sign in with Gosuslugi to see your grades.</string>
+    <string name="welcome_guest">Continue without an account</string>
+    <string name="welcome_gosuslugi">Sign in with Gosuslugi</string>
+    <string name="welcome_signed_out">Signed out. Unsent changes are saved on this phone.</string>
+    <string name="welcome_debug_server">Development server</string>
+    <string name="welcome_debug_apply">Apply</string>
+    <string name="welcome_debug_applied">Server: %1$s</string>
+</resources>

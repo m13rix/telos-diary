@@ -1,0 +1,14 @@
+{
+  "name": "telos-diary",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/run.mjs && node --test tests/android-release.test.mjs tests/homework-review.test.mjs tests/homework-mercury.test.mjs tests/login-lifecycle.test.mjs tests/hosted-auth.test.mjs tests/diary-history.test.mjs tests/timetable-defaults.test.mjs tests/timetable-batch.test.mjs tests/mobile-ui.test.mjs tests/provider-session.test.mjs tests/provider-renewal.test.mjs tests/session-maintenance.test.mjs tests/diary-refresh.test.mjs tests/automatic-refresh.test.mjs tests/automatic-refresh-ui.test.mjs tests/attachments.test.mjs tests/attachments-ui.test.mjs tests/profile.test.mjs",
+    "test:profile": "node --test tests/profile.test.mjs",
+    "test:auth": "node --test tests/login-lifecycle.test.mjs tests/hosted-auth.test.mjs tests/provider-session.test.mjs tests/provider-renewal.test.mjs tests/session-maintenance.test.mjs",
+    "browser:install": "playwright install chromium"
+  },
+  "dependencies": { "playwright": "1.64.1" }
+}
